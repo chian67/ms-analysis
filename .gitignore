@@ -1,0 +1,26 @@
+# Môi trường ảo
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Config
+setting.py
+
+# Output & dữ liệu lớn
+output_results/
+reports/
+*.xlsx
+*.csv
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Temp & log files
+temp.json
+*.log
+
+# Backup folder
+backup/

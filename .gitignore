@@ -9,7 +9,7 @@ setting.py
 
 # Output & dữ liệu lớn
 output_results/
-reports/
+pdf_statements/
 *.xlsx
 *.csv
 *.pdf
